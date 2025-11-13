@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/fe9cb847373f456bb540872965c1610f/artifacts
+end_time: 1763019007423
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: fe9cb847373f456bb540872965c1610f
+run_name: secretive-shoat-685
+run_uuid: fe9cb847373f456bb540872965c1610f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007385
+status: 3
+tags: []
+user_id: ravi

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/858039ed6ecc43659ba772628c6d104a/artifacts
+end_time: 1763019007378
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 858039ed6ecc43659ba772628c6d104a
+run_name: shivering-lynx-919
+run_uuid: 858039ed6ecc43659ba772628c6d104a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007341
+status: 3
+tags: []
+user_id: ravi

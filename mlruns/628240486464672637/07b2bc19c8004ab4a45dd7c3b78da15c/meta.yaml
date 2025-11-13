@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/07b2bc19c8004ab4a45dd7c3b78da15c/artifacts
+end_time: 1763019007606
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 07b2bc19c8004ab4a45dd7c3b78da15c
+run_name: abundant-ram-265
+run_uuid: 07b2bc19c8004ab4a45dd7c3b78da15c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007568
+status: 3
+tags: []
+user_id: ravi

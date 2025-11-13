@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/3bf5bdcb279f42dcade4179e83d8b1da/artifacts
+end_time: 1763019012488
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 3bf5bdcb279f42dcade4179e83d8b1da
+run_name: carefree-sow-193
+run_uuid: 3bf5bdcb279f42dcade4179e83d8b1da
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019003923
+status: 3
+tags: []
+user_id: ravi

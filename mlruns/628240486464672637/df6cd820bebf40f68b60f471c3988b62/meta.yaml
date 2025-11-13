@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/df6cd820bebf40f68b60f471c3988b62/artifacts
+end_time: 1763019007562
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: df6cd820bebf40f68b60f471c3988b62
+run_name: unruly-penguin-281
+run_uuid: df6cd820bebf40f68b60f471c3988b62
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007515
+status: 3
+tags: []
+user_id: ravi

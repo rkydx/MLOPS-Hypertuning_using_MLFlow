@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/f86df30f08db47e4978d8af9ed4d521d/artifacts
+end_time: 1763019007466
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: f86df30f08db47e4978d8af9ed4d521d
+run_name: omniscient-stoat-913
+run_uuid: f86df30f08db47e4978d8af9ed4d521d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007430
+status: 3
+tags: []
+user_id: ravi

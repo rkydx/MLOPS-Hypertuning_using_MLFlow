@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/eb051bcbc5be4bcdbbdb56c393991b05/artifacts
+end_time: 1763019007701
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: eb051bcbc5be4bcdbbdb56c393991b05
+run_name: flawless-swan-781
+run_uuid: eb051bcbc5be4bcdbbdb56c393991b05
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007659
+status: 3
+tags: []
+user_id: ravi

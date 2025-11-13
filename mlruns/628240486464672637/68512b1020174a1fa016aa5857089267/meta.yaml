@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/68512b1020174a1fa016aa5857089267/artifacts
+end_time: 1763019007790
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 68512b1020174a1fa016aa5857089267
+run_name: hilarious-ram-882
+run_uuid: 68512b1020174a1fa016aa5857089267
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007752
+status: 3
+tags: []
+user_id: ravi

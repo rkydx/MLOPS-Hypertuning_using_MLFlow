@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/2756175ea277429cbe4429f94e59c7f2/artifacts
+end_time: 1763019007652
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 2756175ea277429cbe4429f94e59c7f2
+run_name: secretive-carp-487
+run_uuid: 2756175ea277429cbe4429f94e59c7f2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007612
+status: 3
+tags: []
+user_id: ravi

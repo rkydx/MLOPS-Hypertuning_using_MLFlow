@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1763021490656
+current_stage: None
+description: ''
+last_updated_timestamp: 1763021490656
+name: rk-model-1
+run_id: 3bf5bdcb279f42dcade4179e83d8b1da
+run_link: ''
+source: models:/rk-model-1/1
+status: READY
+status_message: null
+storage_location: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/3bf5bdcb279f42dcade4179e83d8b1da/artifacts/random_forest
+user_id: null
+version: 2

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/AIML/MLOps/MLOps_VikashDas/MLOPS-Hypertuning_using_MLFlow/mlruns/628240486464672637/2ed75f9871de4fba8e3f377be91d0d77/artifacts
+end_time: 1763019007834
+entry_point_name: ''
+experiment_id: '628240486464672637'
+lifecycle_stage: active
+run_id: 2ed75f9871de4fba8e3f377be91d0d77
+run_name: puzzled-finch-891
+run_uuid: 2ed75f9871de4fba8e3f377be91d0d77
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763019007797
+status: 3
+tags: []
+user_id: ravi
